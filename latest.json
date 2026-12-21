@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "enabled": false,
-  "versionCode": 121,
-  "versionName": "2.0.0-alpha73",
-  "apkUrl": "",
-  "sha256": "",
-  "releaseNotes": "Исходная версия Alpha73. Канал обновлений и публикация APK ещё настраиваются."
+  "enabled": true,
+  "versionCode": 122,
+  "versionName": "2.0.0-alpha74",
+  "apkUrl": "https://github.com/fembou20-wq/FloatChat-Releases/releases/download/v2.0.0-alpha74/FloatChat-2.0.0-alpha74.apk",
+  "sha256": "57e67c08778375b5de295879e0d799e0ec93553cc5a188ddc93d00d2fd9d86ef",
+  "releaseNotes": "Добавлено автоматическое обновление FloatChat"
 }
