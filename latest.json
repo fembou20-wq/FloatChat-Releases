@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "versionCode": 126,
-  "versionName": "2.0.0-alpha78",
-  "apkUrl": "https://github.com/fembou20-wq/FloatChat-Releases/releases/download/v2.0.0-alpha78/FloatChat-2.0.0-alpha78.apk",
-  "sha256": "b0e292542bead833b464c1206f8552b741506c4e6c1674b94cebf6f03f7e066d",
-  "releaseNotes": "Кнопка обновления в нижней панели"
+  "versionCode": 128,
+  "versionName": "2.0.0-alpha80",
+  "apkUrl": "https://github.com/fembou20-wq/FloatChat-Releases/releases/download/v2.0.0-alpha80/FloatChat-2.0.0-alpha80.apk",
+  "sha256": "77430b528dc8cd76832b85fe0f8ae85c337b9dc4218365375a891515e247aa7b",
+  "releaseNotes": "Добавлены Onitama, Santorini и Мельница; улучшено закрытие окна чата"
 }
