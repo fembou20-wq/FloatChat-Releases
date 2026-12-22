@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "versionCode": 125,
-  "versionName": "2.0.0-alpha77",
-  "apkUrl": "https://github.com/fembou20-wq/FloatChat-Releases/releases/download/v2.0.0-alpha77/FloatChat-2.0.0-alpha77.apk",
-  "sha256": "ee84526d821e241b55370d6d4345c6ae4254ce16afc9f4e208806a1e6121f3c8",
-  "releaseNotes": "Ручная проверка и статус обновлений"
+  "versionCode": 126,
+  "versionName": "2.0.0-alpha78",
+  "apkUrl": "https://github.com/fembou20-wq/FloatChat-Releases/releases/download/v2.0.0-alpha78/FloatChat-2.0.0-alpha78.apk",
+  "sha256": "b0e292542bead833b464c1206f8552b741506c4e6c1674b94cebf6f03f7e066d",
+  "releaseNotes": "Кнопка обновления в нижней панели"
 }
